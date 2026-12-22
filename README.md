@@ -566,6 +566,17 @@ Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AW
 - Resposta a incidentes
 - Computação forense
 
+<img src="https://img.shields.io/badge/Lógica_de_Programação_com_Java-8AE675?style=flat-square" alt="u6"/>
+
+- Introdução à Linguagem Java
+- Estruturas Condicionais
+- Estruturas de Repetição
+- Vetores e Matrizes
+- Introdução à Programação Orientada a Objetos
+- Herança
+- Polimorfismo
+- Collections
+
 </div>
 </details>
 
@@ -646,6 +657,9 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas              
+    Lógica de Programação com Java                                       :done, 2026-12-22, 1d
 
     section Universidade União das Américas             
     Data Mapping and Privacy Goverance                                   :done, 2026-05-15, 1d

@@ -544,6 +544,17 @@ Skills: Service enumeration, hard-coded creds, direct root.
 - Incident response
 - Computer forensics
 
+<img src="https://img.shields.io/badge/Programming_Logic_with_Java-8AE675?style=flat-square" alt="u6"/>
+
+- Introduction to the Java Language
+- Conditional Structures
+- Loop Structures
+- Arrays and Matrices
+- Introduction to Object-Oriented Programming
+- Inheritance
+- Polymorphism
+- Collections
+
 </div>
 </details>
 
@@ -624,6 +635,9 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas              
+    Programming Logic with Java                                          :done, 2026-12-22, 1d
 
     section Universidade União das Américas             
     Data Mapping and Privacy Goverance                                   :done, 2026-05-15, 1d
