@@ -879,6 +879,58 @@ Skills: Redes, hardening, SSHFS, UFW, Wazuh.
 - Funciones de grupo y subconsultas
 - Creación de otros objetos
 
+<img src="https://img.shields.io/badge/Estructuras_de_Datos_para_Sistemas_Inteligentes-8AE675?style=flat-square" alt="u18"/>
+
+- Entendiendo las estructuras de datos
+- Vectores y matrices
+- Ordenación
+- Recursión I y II
+- Pila y sus aplicaciones
+- Cola y sus aplicaciones
+- Lista enlazada: elementos y aplicaciones
+- Árboles
+- Árboles binarios
+- Recorridos en árboles
+- Proyecto con árbol binario
+
+<img src="https://img.shields.io/badge/Arquitectura_de_BI_y_Big_Data-8AE675?style=flat-square" alt="u19"/>
+
+- Análisis de datos en data warehouse
+- Modelado de datos para DW
+- Arquitecturas de soluciones para DW
+- Procesos y herramientas involucradas
+- Prácticas con Microsoft Power BI
+- Conceptos de minería de datos
+- Aplicabilidad de la minería de datos
+- Minería de datos no convencionales
+- CRM analítico y SCM analítico
+- Inteligencia competitiva con BI
+- Fundamentos de Big Data
+- Cultura data driven y gobernanza de datos
+- Hadoop y HDFS
+- Herramientas de Big Data Cloudera
+- Base de datos NoSQL: MongoDB
+- Soluciones de Big Data en Google Cloud
+
+<img src="https://img.shields.io/badge/Plataformas_para_Desarrollo_en_la_Nube-8AE675?style=flat-square" alt="u20"/>
+
+- Arquitectura de aplicaciones en capas
+- Patrones de e-business
+- Mejores prácticas
+- Servicios, protocolos y servidores web
+- Infraestructura básica de seguridad para la web
+- Servidores de portales corporativos
+- Arquitectura orientada a servicios
+- Fundamentos de cloud computing: terminologías y conceptos
+- Software as a Service (SaaS)
+- Platform as a Service (PaaS)
+- Infrastructure as a Service (IaaS)
+- Beneficios, desafíos y riesgos de las plataformas y servicios
+- Service Level Agreements (SLAs) para servicios de cloud
+- Análisis de rendimiento
+- Migración y transformación de servidores hacia proveedores de nube
+- El futuro y la evolución de los servicios cloud
+
 </div>
 </details>
 
@@ -959,6 +1011,15 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas                       
+    Plataformas para Desarrollo en la Nube                               :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                      
+    Arquitectura de BI y Big Data                                        :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                     
+    Estructuras de Datos para Sistemas Inteligentes                      :done, 2026-12-26, 1d
 
     section Universidade União das Américas                    
     Essential DataBase                                                   :done, 2026-12-26, 1d

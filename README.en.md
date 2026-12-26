@@ -879,6 +879,58 @@ Skills: Networking, hardening, SSHFS, UFW, Wazuh.
 - Group functions and subqueries
 - Creating other objects
 
+<img src="https://img.shields.io/badge/Data_Structures_for_Intelligent_Systems-8AE675?style=flat-square" alt="u18"/>
+
+- Understanding data structures
+- Vectors and matrices
+- Sorting
+- Recursion I and II
+- Stacks and their applications
+- Queues and their applications
+- Linked lists: elements and applications
+- Trees
+- Binary trees
+- Tree traversals
+- Binary tree project
+
+<img src="https://img.shields.io/badge/BI_and_Big_Data_Architecture-8AE675?style=flat-square" alt="u19"/>
+
+- Data analysis in data warehouses
+- Data modeling for DW
+- Solution architectures for DW
+- Processes and tools involved
+- Hands-on with Microsoft Power BI
+- Data mining concepts
+- Applicability of data mining
+- Unconventional data mining
+- Analytical CRM and analytical SCM
+- Competitive intelligence with BI
+- Big Data fundamentals
+- Data-driven culture and data governance
+- Hadoop and HDFS
+- Cloudera Big Data tools
+- NoSQL databases: MongoDB
+- Big Data solutions on Google Cloud
+
+<img src="https://img.shields.io/badge/Cloud_Development_Platforms-8AE675?style=flat-square" alt="u20"/>
+
+- Layered application architecture
+- E-business patterns
+- Best practices
+- Web services, protocols and servers
+- Basic web security infrastructure
+- Corporate portal servers
+- Service-oriented architecture
+- Cloud computing fundamentals: terminology and concepts
+- Software as a Service (SaaS)
+- Platform as a Service (PaaS)
+- Infrastructure as a Service (IaaS)
+- Benefits, challenges and risks of platforms and services
+- Service Level Agreements (SLAs) for cloud services
+- Performance analysis
+- Server migration and transformation to cloud providers
+- The future and evolution of cloud services
+
 </div>
 </details>
 
@@ -959,6 +1011,15 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas                       
+    Cloud Development Platforms                                          :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                      
+    BI and Big Data Architecture                                         :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                     
+    Data Structures for Intelligent Systems                              :done, 2026-12-26, 1d
 
     section Universidade União das Américas                    
     Essential DataBase                                                   :done, 2026-12-26, 1d
