@@ -929,6 +929,39 @@ Skills: Redes, hardening, SSHFS, UFW, Wazuh.
 - Migração e Transformação de Servidores para Provedores de Nuvem
 - O Futuro e a Evolução dos Serviços Cloud
 
+<img src="https://img.shields.io/badge/Arquitetura_e_Modelagem_de_Dados-8AE675?style=flat-square" alt="u21"/>
+
+- Introdução à Arquitetura e Modelagem de Dados
+- Arquitetura de Dados
+- Modelagem de Dados
+- Sistemas Transacionais
+- Data
+- Modelagem Relacional
+- Entidades, Atributos e Relacionamentos
+- JSON
+
+<img src="https://img.shields.io/badge/Cloud_diversity_AWS-8AE675?style=flat-square" alt="u22"/>
+
+- Introdução à Nuvem AWS
+- Princípios da Arquitetura AWS
+- Principais Serviços da AWS
+- Segurança e Conformidade
+- Faturamento e Otimização de Custos
+- Gerenciamento de Contas na AWS
+- Implantação e Operações
+- Experiência Prática e Estudos Avançados
+
+<img src="https://img.shields.io/badge/Análise_de_Dados_e_BI_para_Tomada_de_Decisão-8AE675?style=flat-square" alt="u23"/>
+
+- Analytics e Business Intelligence
+- Usabilidade de Ferramenta de Analytics
+- Métricas
+- Modelagem e Relacionamento
+- Tratamento de Dados
+- Data Visualization
+- Aplicabilidades na Análise
+- Gestão e Privacidade de Dados
+
 </div>
 </details>
 
@@ -1009,6 +1042,18 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas                           
+    Gestão do Tempo                                                      :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                          
+    Análise de Dados e BI para Tomada de Decisão                         :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                         
+    Cloud diversity AWS                                                  :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                        
+    Arquitetura e Modelagem de Dados                                     :done, 2026-12-26, 1d
 
     section Universidade União das Américas                       
     Plataformas para Desenvolvimento em Nuvem                            :done, 2026-12-26, 1d

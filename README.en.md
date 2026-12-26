@@ -931,6 +931,39 @@ Skills: Networking, hardening, SSHFS, UFW, Wazuh.
 - Server migration and transformation to cloud providers
 - The future and evolution of cloud services
 
+<img src="https://img.shields.io/badge/Data_Architecture_and_Modeling-8AE675?style=flat-square" alt="u21"/>
+
+- Introduction to data architecture and modeling
+- Data architecture
+- Data modeling
+- Transactional systems
+- Data
+- Relational modeling
+- Entities, attributes and relationships
+- JSON
+
+<img src="https://img.shields.io/badge/Cloud_Diversity_AWS-8AE675?style=flat-square" alt="u22"/>
+
+- Introduction to the AWS cloud
+- AWS architecture principles
+- Core AWS services
+- Security and compliance
+- Billing and cost optimization
+- AWS account management
+- Deployment and operations
+- Hands-on experience and advanced studies
+
+<img src="https://img.shields.io/badge/Data_Analysis_and_BI_for_Decision_Making-8AE675?style=flat-square" alt="u23"/>
+
+- Analytics and business intelligence
+- Analytics tool usability
+- Metrics
+- Modeling and relationships
+- Data preparation
+- Data visualization
+- Applications in analysis
+- Data management and privacy
+
 </div>
 </details>
 
@@ -1011,6 +1044,18 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas                           
+    Time Management                                                      :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                          
+    Data Analysis and BI for Decision Making                             :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                         
+    Cloud Diversity AWS                                                  :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                        
+    Data Architecture and Modeling                                       :done, 2026-12-26, 1d
 
     section Universidade União das Américas                       
     Cloud Development Platforms                                          :done, 2026-12-26, 1d
