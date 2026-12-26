@@ -39,13 +39,15 @@
 <div align="center">
   <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
 </div>
-Software Engineer focused on Offensive Security and Governance.
-I combine a technical development foundation with an attacker mindset to build
-systems that are resilient from the code up.
+Backend and Full Stack Software Developer, focused on REST APIs, system
+integrations, ERP and process automation. I work end to end: I understand
+the business rules, model the data, build the APIs and integrate the systems
+that need to talk to each other.
 
-Currently Top 6% in the TryHackMe global ranking, with constant practice
-in authorized pentests, vulnerability analysis and the development of
-custom tools for security automation.
+Stack: Python, Node.js, TypeScript, React, Java, SQL and PostgreSQL, with AWS,
+Docker and Git. My edge is security: I come from pentest and AppSec, take on
+projects through my own company and build with an attacker mindset from the
+code up. Top 6% in the TryHackMe global ranking.
 
 <!-- ══════════════════════════ NAVEGAÇÃO ══════════════════════════ -->
 

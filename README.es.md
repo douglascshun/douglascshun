@@ -39,13 +39,15 @@
 <div align="center">
   <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
 </div>
-Ingeniero de Software enfocado en Seguridad Ofensiva y Gobernanza.
-Uno la base técnica en desarrollo a la mentalidad de atacante para crear
-sistemas resilientes desde el código.
+Desarrollador de Software Backend y Full Stack, enfocado en APIs REST,
+integraciones entre sistemas, ERP y automatización de procesos. Trabajo de
+punta a punta: entiendo la regla de negocio, modelo los datos, construyo las
+APIs e integro los sistemas que necesitan comunicarse entre sí.
 
-Actualmente Top 6% en el ranking global de TryHackMe, con práctica constante
-en pentests autorizados, análisis de vulnerabilidades y desarrollo de
-herramientas personalizadas para automatización de seguridad.
+Stack: Python, Node.js, TypeScript, React, Java, SQL y PostgreSQL, con AWS,
+Docker y Git. Mi diferencial es la seguridad: vengo del pentest y AppSec,
+atiendo proyectos con mi propia empresa y desarrollo con mentalidad de
+atacante desde el código. Top 6% en el ranking global de TryHackMe.
 
 <!-- ══════════════════════════ NAVEGAÇÃO ══════════════════════════ -->
 

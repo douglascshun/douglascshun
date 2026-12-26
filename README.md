@@ -39,14 +39,15 @@
 <div align="center">
   <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
 </div>
-Engenheiro de Software com foco em Segurança Ofensiva / Red Team e AppSec,
-atendendo projetos de pentest, AppSec e desenvolvimento pelo meu CNPJ.
-Uno a base técnica em desenvolvimento à mentalidade de atacante para criar
-sistemas resilientes desde o código.
+Desenvolvedor de Software Backend e Full Stack, com foco em APIs REST,
+integrações entre sistemas, ERP e automação de processos. Atuo de ponta a
+ponta: entendo a regra de negócio, modelo os dados, construo as APIs e
+integro os sistemas que precisam conversar entre si.
 
-Atualmente Top 6% no ranking global do TryHackMe, com prática constante
-em pentests autorizados, análise de vulnerabilidades e desenvolvimento de
-ferramentas customizadas para automação de segurança.
+Stack: Python, Node.js, TypeScript, React, Java, SQL e PostgreSQL, com AWS,
+Docker e Git. O diferencial é a segurança: venho de pentest e AppSec, atendo
+projetos pelo meu CNPJ e desenvolvo pensando como atacante desde o código.
+Top 6% no ranking global do TryHackMe.
 
 <!-- ══════════════════════════ NAVEGAÇÃO ══════════════════════════ -->
 
