@@ -544,7 +544,73 @@ Skills: Service enumeration, hard-coded creds, direct root.
 - Incident response
 - Computer forensics
 
-<img src="https://img.shields.io/badge/Programming_Logic_with_Java-8AE675?style=flat-square" alt="u6"/>
+<img src="https://img.shields.io/badge/Network_Security-8AE675?style=flat-square" alt="u6"/>
+
+- Network Security definition and concepts
+- Threats and network devices
+- The pillars of Information Security
+- Security controls, identity management and traffic control
+- Main network security tools
+- Pentests and the OSI model
+- Network monitoring, management and logging
+- Secure network deployment and support project
+
+<img src="https://img.shields.io/badge/Cloud_Security-8AE675?style=flat-square" alt="u7"/>
+
+- Cloud architecture
+- Cloud security infrastructure
+- Security management
+- Cloud risk
+- Cloud data security
+- Cloud application security
+- Cloud identity management
+- Secure cloud operations
+
+<img src="https://img.shields.io/badge/IoT_Security-8AE675?style=flat-square" alt="u8"/>
+
+- IoT fundamentals
+- IoT architecture and applications
+- IoT under attack: overview
+- Best practices for IoT device security
+- IoT attacks in detail: most common security risks
+- Endpoint security
+- Network and cloud infrastructure security in IoT
+- Practical examples of security breaches
+
+<img src="https://img.shields.io/badge/Computer_Security_Incident_Response_Teams-8AE675?style=flat-square" alt="u9"/>
+
+- CERT Resiliency Engineering Framework
+- Building a CSIRT
+- Operational management of a CSIRT
+- Incident management process
+- Incident management
+- Advanced incident handling
+- Vulnerability management
+- Checklist for building a CSIRT
+
+<img src="https://img.shields.io/badge/Privacy_and_Data_Protection-8AE675?style=flat-square" alt="u10"/>
+
+- Data protection laws
+- Data
+- Data protection and privacy
+- Data sovereignty
+- LGPD principles
+- Data ownership
+- Enforcement
+- Relating to the LGPD
+
+<img src="https://img.shields.io/badge/Data_Mapping_and_Privacy_Governance-8AE675?style=flat-square" alt="u11"/>
+
+- Organizational maturity
+- Personal data inventory
+- Data flow mapping and inventories
+- Process risk management
+- Brazilian General Data Protection Law (LGPD)
+- Personal data protection management systems
+- Information security
+- Impact reports and documentation
+
+<img src="https://img.shields.io/badge/Programming_Logic_with_Java-8AE675?style=flat-square" alt="u12"/>
 
 - Introduction to the Java Language
 - Conditional Structures
@@ -554,6 +620,38 @@ Skills: Service enumeration, hard-coded creds, direct root.
 - Inheritance
 - Polymorphism
 - Collections
+
+<img src="https://img.shields.io/badge/Software_Interface-8AE675?style=flat-square" alt="u13"/>
+
+- User Experience (UX)
+- User Interface (UI)
+- Key knowledge
+- Design methodologies
+- Empathize and Define phases
+- Ideation phase
+- Prototyping phase
+- Testing phases
+- Agile methodologies
+- The work of the UX and design professional
+
+<img src="https://img.shields.io/badge/Advanced_Project_Management-8AE675?style=flat-square" alt="u14"/>
+
+- The dawn of Project Management
+- Technical and psychosocial skills
+- Scope: the work to be done
+- Scope: the structure
+- Sequencing
+- Schedule
+- Budget
+- Close monitoring
+- Risks
+- Agreement and compliance
+- Stakeholders
+- The process
+- Motivation and commitment
+- Set the pace
+- Prototyping
+- Changes
 
 </div>
 </details>
@@ -635,6 +733,12 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas                
+    Advanced Project Management                                          :done, 2026-12-26, 1d
+
+    section Universidade União das Américas               
+    Software Interface                                                   :done, 2026-12-26, 1d
 
     section Universidade União das Américas              
     Programming Logic with Java                                          :done, 2026-12-22, 1d

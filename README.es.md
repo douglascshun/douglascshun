@@ -544,7 +544,73 @@ Skills: Enumeración servicios, hard-coded creds, root directo.
 - Respuesta a incidentes
 - Computación forense
 
-<img src="https://img.shields.io/badge/Lógica_de_Programación_con_Java-8AE675?style=flat-square" alt="u6"/>
+<img src="https://img.shields.io/badge/Network_Security-8AE675?style=flat-square" alt="u6"/>
+
+- Definición y concepto de Network Security
+- Amenazas y dispositivos de red
+- Los pilares de la Seguridad de la Información
+- Controles de seguridad, gestión de identidad y control de tráfico
+- Principales herramientas de seguridad en redes
+- Pentests y el modelo OSI
+- Monitoreo, gestión y logs de redes
+- Proyecto de implementación y soporte de red segura
+
+<img src="https://img.shields.io/badge/Cloud_Security-8AE675?style=flat-square" alt="u7"/>
+
+- Arquitectura de nube
+- Infraestructura de seguridad para la nube
+- Gestión de seguridad
+- Riesgo en la nube
+- Seguridad de datos en la nube
+- Seguridad de aplicaciones en la nube
+- Gestión de identidad en la nube
+- Operación segura de la nube
+
+<img src="https://img.shields.io/badge/IoT_Security-8AE675?style=flat-square" alt="u8"/>
+
+- Fundamentos de IoT
+- Arquitectura y aplicaciones de IoT
+- IoT bajo ataque: visión general
+- Mejores prácticas de seguridad para dispositivos IoT
+- Ataques IoT en detalle: riesgos de seguridad más comunes
+- Seguridad de endpoint
+- Seguridad de infraestructura de red y cloud en IoT
+- Ejemplos prácticos de brechas de seguridad
+
+<img src="https://img.shields.io/badge/Computer_Security_Incident_Response_Teams-8AE675?style=flat-square" alt="u9"/>
+
+- CERT Resiliency Engineering Framework
+- Creación de un CSIRT
+- Gestión operativa de un CSIRT
+- Proceso de gestión de incidentes
+- Gestión de incidentes
+- Tratamiento avanzado de incidentes
+- Gestión de vulnerabilidades
+- Checklist para la creación de un CSIRT
+
+<img src="https://img.shields.io/badge/Privacy_and_Data_Protection-8AE675?style=flat-square" alt="u10"/>
+
+- Leyes de protección de datos
+- Datos
+- Protección y privacidad de datos
+- Soberanía de datos
+- Principios de la LGPD
+- Propiedad de los datos
+- Fiscalización
+- Relacionando la LGPD
+
+<img src="https://img.shields.io/badge/Data_Mapping_and_Privacy_Governance-8AE675?style=flat-square" alt="u11"/>
+
+- Madurez organizacional
+- Inventario de datos personales
+- Mapeo de flujos de datos e inventarios
+- Gestión de riesgos en procesos
+- Ley General de Protección de Datos (LGPD)
+- Sistemas de gestión de protección de datos personales
+- Seguridad de la información
+- Informes de impacto y documentación
+
+<img src="https://img.shields.io/badge/Lógica_de_Programación_con_Java-8AE675?style=flat-square" alt="u12"/>
 
 - Introducción al Lenguaje Java
 - Estructuras Condicionales
@@ -554,6 +620,38 @@ Skills: Enumeración servicios, hard-coded creds, root directo.
 - Herencia
 - Polimorfismo
 - Collections
+
+<img src="https://img.shields.io/badge/Interfaz_de_Software-8AE675?style=flat-square" alt="u13"/>
+
+- Experiencia de Usuario (UX)
+- Interfaz de Usuario (UI)
+- Conocimientos importantes
+- Metodologías de Diseño
+- Fases de Empatía y de Definición
+- Fase de Ideación
+- Fase de Prototipado
+- Fases de pruebas
+- Metodologías Ágiles
+- El trabajo del profesional de UX y diseño
+
+<img src="https://img.shields.io/badge/Gestión_Avanzada_de_Proyectos-8AE675?style=flat-square" alt="u14"/>
+
+- El amanecer de la Gestión de Proyectos
+- Habilidades técnicas y psicosociales
+- Alcance: el trabajo a realizar
+- Alcance: la estructura
+- Secuenciación
+- Cronograma
+- Presupuesto
+- Seguimiento atento
+- Riesgos
+- Concordancia y conformidad
+- Partes interesadas
+- El proceso
+- Motivación y compromiso
+- Marca el ritmo
+- Prototipado
+- Cambios
 
 </div>
 </details>
@@ -635,6 +733,12 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas                
+    Gestión Avanzada de Proyectos                                        :done, 2026-12-26, 1d
+
+    section Universidade União das Américas               
+    Interfaz de Software                                                 :done, 2026-12-26, 1d
 
     section Universidade União das Américas              
     Lógica de Programación con Java                                      :done, 2026-12-22, 1d
