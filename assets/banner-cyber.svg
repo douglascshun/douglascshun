@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 511" width="1600" height="511" role="img" aria-label="Banner de cybersecurity">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03040d"/>
+      <stop offset="0.55" stop-color="#06103a"/>
+      <stop offset="1" stop-color="#0a1f63"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1987F0" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1987F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1987F0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#4fc3ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#1987F0" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1987F0" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .ln{stroke:#1987F0;stroke-opacity:.45;stroke-width:1.5;fill:none}
+      .nd{fill:#4fc3ff;filter:url(#glow);animation:pulse 2.4s ease-in-out infinite}
+      .d1{animation-delay:.4s}.d2{animation-delay:.8s}.d3{animation-delay:1.2s}.d4{animation-delay:1.6s}.d5{animation-delay:2s}
+      .pk{fill:#9be7ff;filter:url(#glow)}
+      .tx{font-family:'Courier New',monospace;font-size:15px;fill:#1987F0;fill-opacity:.55}
+      .ring{fill:none;stroke:#1987F0;stroke-width:2;transform-origin:800px 255px;animation:spin 18s linear infinite}
+      .ring2{fill:none;stroke:#4fc3ff;stroke-opacity:.5;stroke-width:1.5;stroke-dasharray:6 14;transform-origin:800px 255px;animation:spin 26s linear infinite reverse}
+      .shield{filter:url(#glow);animation:breathe 3s ease-in-out infinite;transform-origin:800px 255px}
+      .scan{animation:sweep 5s linear infinite}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes breathe{0%,100%{opacity:.85}50%{opacity:1}}
+      @keyframes sweep{from{transform:translateX(-400px)}to{transform:translateX(1600px)}}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="1600" height="511" fill="url(#bg)"/>
+  <rect width="1600" height="511" fill="url(#grid)"/>
+
+  <!-- rede de nós -->
+  <g class="ln">
+    <path d="M90 110L260 70L420 150L560 90L690 190"/>
+    <path d="M120 400L280 330L430 380L590 300L690 320"/>
+    <path d="M260 70L280 330M420 150L430 380M560 90L590 300"/>
+    <path d="M1510 120L1340 80L1180 160L1040 100L910 190"/>
+    <path d="M1480 410L1320 340L1170 390L1010 310L910 320"/>
+    <path d="M1340 80L1320 340M1180 160L1170 390M1040 100L1010 310"/>
+  </g>
+  <g>
+    <circle class="nd" cx="90" cy="110" r="4"/><circle class="nd d1" cx="260" cy="70" r="5"/>
+    <circle class="nd d2" cx="420" cy="150" r="4"/><circle class="nd d3" cx="560" cy="90" r="5"/>
+    <circle class="nd d4" cx="120" cy="400" r="4"/><circle class="nd d5" cx="280" cy="330" r="5"/>
+    <circle class="nd d1" cx="430" cy="380" r="4"/><circle class="nd d2" cx="590" cy="300" r="5"/>
+    <circle class="nd d3" cx="1510" cy="120" r="4"/><circle class="nd d4" cx="1340" cy="80" r="5"/>
+    <circle class="nd d5" cx="1180" cy="160" r="4"/><circle class="nd" cx="1040" cy="100" r="5"/>
+    <circle class="nd d2" cx="1480" cy="410" r="4"/><circle class="nd d3" cx="1320" cy="340" r="5"/>
+    <circle class="nd d4" cx="1170" cy="390" r="4"/><circle class="nd d1" cx="1010" cy="310" r="5"/>
+  </g>
+  <!-- pacotes correndo pela rede -->
+  <circle class="pk" r="3"><animateMotion dur="4s" repeatCount="indefinite" path="M90 110L260 70L420 150L560 90L690 190"/></circle>
+  <circle class="pk" r="3"><animateMotion dur="5s" repeatCount="indefinite" path="M120 400L280 330L430 380L590 300L690 320"/></circle>
+  <circle class="pk" r="3"><animateMotion dur="4.5s" repeatCount="indefinite" path="M1510 120L1340 80L1180 160L1040 100L910 190"/></circle>
+  <circle class="pk" r="3"><animateMotion dur="5.5s" repeatCount="indefinite" path="M1480 410L1320 340L1170 390L1010 310L910 320"/></circle>
+
+  <!-- escudo central -->
+  <circle cx="800" cy="255" r="210" fill="url(#halo)"/>
+  <circle class="ring" cx="800" cy="255" r="160" stroke-dasharray="60 20 10 20"/>
+  <circle class="ring2" cx="800" cy="255" r="190"/>
+  <g class="shield">
+    <path d="M800 140L890 175V250C890 315 850 360 800 380C750 360 710 315 710 250V175Z" fill="#06103a" stroke="#4fc3ff" stroke-width="4"/>
+    <rect x="770" y="250" width="60" height="50" rx="6" fill="none" stroke="#9be7ff" stroke-width="4"/>
+    <path d="M782 250V232A18 18 0 0 1 818 232V250" fill="none" stroke="#9be7ff" stroke-width="4"/>
+    <circle cx="800" cy="272" r="6" fill="#9be7ff"/>
+    <rect x="797" y="274" width="6" height="14" fill="#9be7ff"/>
+  </g>
+
+  <!-- linhas de terminal -->
+  <text class="tx" x="40" y="480">$ nmap -sV --script vuln target</text>
+  <text class="tx" x="40" y="40">0101 1001 0110 1110 0011 1010</text>
+  <text class="tx" x="1240" y="40" >[ OK ] firewall ativo</text>
+  <text class="tx" x="1200" y="480">root@kali:~# whoami<tspan class="cur">_</tspan></text>
+
+  <!-- varredura -->
+  <rect class="scan" x="0" y="0" width="300" height="511" fill="url(#scan)"/>
+</svg>
