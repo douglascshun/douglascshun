@@ -59,9 +59,9 @@ Atalhos
 </div>
   <br>
 <a href="#sobre"><img src="https://img.shields.io/badge/▸_SOBRE-1987F0?style=for-the-badge&logoColor=white" alt="sobre"/></a>
-<a href="#Tecnologias"><img src="https://img.shields.io/badge/▸_TÉCNOLOGIAS-000000?style=for-the-badge" alt="Tecnologias"/></a>
+<a href="#Tecnologias"><img src="https://img.shields.io/badge/▸_TECNOLOGIAS-000000?style=for-the-badge" alt="Tecnologias"/></a>
 <a href="#projetos"><img src="https://img.shields.io/badge/▸_PROJETOS-1987F0?style=for-the-badge" alt="Projetos"/></a>
-<a href="#contribuicoes"><img src="https://img.shields.io/badge/▸_Contribuíções-000000?style=for-the-badge" alt="contribuicoes"/></a>
+<a href="#contribuicoes"><img src="https://img.shields.io/badge/▸_CONTRIBUIÇÕES-000000?style=for-the-badge" alt="contribuicoes"/></a>
 <a href="#certificacoes"><img src="https://img.shields.io/badge/▸_CERTIFICAÇÕES-1987F0?style=for-the-badge" alt="certificacoes"/></a>
 <a href="#formacao"><img src="https://img.shields.io/badge/▸_FORMAÇÃO-000000?style=for-the-badge" alt="formacao"/></a>
 <a href="#jornada"><img src="https://img.shields.io/badge/▸_JORNADA-1987F0?style=for-the-badge" alt="jornada"/></a>
@@ -225,7 +225,7 @@ Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AW
 
 <!-- ══════════════════════════ PROJETOS ══════════════════════════ -->
 
-## Contibuições
+## Contribuições
 <a id="contribuicoes"></a>
 
 <p align="center"><img src="https://raw.githubusercontent.com/douglascshun/douglascshun/output/activity-graph.svg" alt="Gráfico de contribuições dos últimos 31 dias" width="100%"/></p>
@@ -767,10 +767,10 @@ gantt
     Lógica de Programação com Java                                       :done, 2026-12-22, 1d
 
     section Universidade União das Américas             
-    Data Mapping and Privacy Goverance                                   :done, 2026-05-15, 1d
+    Data Mapping and Privacy Governance                                   :done, 2026-05-15, 1d
 
     section Universidade União das Américas            
-    Privacy and Data Protecion                                           :done, 2026-05-11, 1d
+    Privacy and Data Protection                                           :done, 2026-05-11, 1d
 
     section Universidade União das Américas           
     Computer Security Incident Response Teams                            :done, 2026-04-15, 1d
@@ -791,8 +791,8 @@ gantt
     section MIT (Massachusetts Institute of Technology)
     Introduction to Engineering Concepts                                 :crit, 2026-03-04, 1d
 
-    section Universidade União das Ameŕicas       
-    Cyber Thert Management                                               :done, 2026-02-27, 1d
+    section Universidade União das Américas                 
+    Cyber Threat Management                                               :done, 2026-02-27, 1d
 
     section Harvard
     CS50's Introduction to Cybersecurity                                 :crit, 2026-02-24, 1d
