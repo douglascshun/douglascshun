@@ -16,7 +16,7 @@
 <div>
   <img 
     style="width: 10100px;" 
-    src="https://www.pulsetechnology.com/hs-fs/hubfs/Cybersecurity%20Graphic.gif?width=1600&height=511&name=Cybersecurity%20Graphic.gif"
+    src="assets/banner-cyber.svg"
     />
 </div>
      
@@ -47,7 +47,8 @@ integro os sistemas que precisam conversar entre si.
 Stack: Python, Node.js, TypeScript, React, Java, SQL e PostgreSQL, com AWS,
 Docker e Git. O diferencial é a segurança: venho de pentest e AppSec, atendo
 projetos pelo meu CNPJ e desenvolvo pensando como atacante desde o código.
-Top 6% no ranking global do TryHackMe.
+Top 6% no ranking global do TryHackMe e 1º lugar na Liga de Ouro semanal da plataforma.
+Aberto a oportunidades como Desenvolvedor de Software, Backend ou Full Stack.
 
 <!-- ══════════════════════════ NAVEGAÇÃO ══════════════════════════ -->
 
@@ -82,7 +83,7 @@ Atalhos
 
 
 <pre>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2000&pause=100&left=true&vCenter=true&width=500&lines=;_;;_;%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88;Initializing+system...;;%3E+Acesso+concedido+.++.++.+;%3E+Bem+vindo+ao+mainframe;%3E+Sou+Douglas+Cshunderlick;%3E+Penso+como+atacante%2C+construo+como+defensor;%3E+Seguran%C3%A7a+desde+o+c%C3%B3digo%2C+n%C3%A3o+como+remendo;%3E+Pentester+%7C+AppSec+%7C+Secure+Development;%3E+Top+6%25+mundial+no+TryHackMe;%3E;%3E+See+u;Reboot;%3E+" 
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2000&pause=100&left=true&vCenter=true&width=500&lines=;_;;_;%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88;Initializing+system...;;%3E+Acesso+concedido+.++.++.+;%3E+Bem+vindo+ao+mainframe;%3E+Sou+Douglas+Cshunderlick;%3E+Penso+como+atacante%2C+construo+como+defensor;%3E+Seguran%C3%A7a+desde+o+c%C3%B3digo%2C+n%C3%A3o+como+remendo;%3E+Backend+%7C+Full+Stack+%7C+AppSec;%3E+Top+6%25+mundial+no+TryHackMe;%3E;%3E+See+u;Reboot;%3E+" 
     style="width: 720px;" 
     alt="Typing SVG">
 </pre>
@@ -102,7 +103,7 @@ Atalhos
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=apple,kali,linux,windows,py,js,typescript,php,bash,powershell,vim,vscode,obsidian&theme=dark" alt="skills"/>
+<img src="https://skillicons.dev/icons?i=apple,kali,linux,windows,py,js,typescript,java,nodejs,php,bash,powershell,git,vim,vscode,obsidian&perline=16&theme=dark" alt="skills"/>
 
 </div>
 
@@ -155,6 +156,94 @@ Atalhos
 <img src="https://img.shields.io/badge/ISO_27001-005571?style=flat-square" alt="iso"/>
 <img src="https://img.shields.io/badge/NIST_RMF-004B87?style=flat-square" alt="nist"/>
 <img src="https://img.shields.io/badge/LGPD-2E7D32?style=flat-square" alt="lgpd"/>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%" align="center">
+
+**Backend & Dados**
+
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="fastapi"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="postgres"/>
+<img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="odoo"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="sql"/>
+<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
+
+</td>
+<td valign="top" width="33%" align="center">
+
+**Frontend & Testes**
+
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="nextjs"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="react"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="playwright"/>
+
+</td>
+<td valign="top" width="33%" align="center">
+
+**DevOps & Cloud**
+
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="docker"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="aws"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="gh-actions"/>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%" align="center">
+
+**IA Aplicada**
+
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="gemini"/>
+<img src="https://img.shields.io/badge/LLMs_(OCR)-412991?style=flat-square" alt="llm-ocr"/>
+<img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="mcp"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="ollama"/>
+<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="whisper"/>
+
+</td>
+<td valign="top" width="33%" align="center">
+
+**Defesa & DevSecOps**
+
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
+<img src="https://img.shields.io/badge/Wazuh-005571?style=flat-square" alt="wazuh"/>
+<img src="https://img.shields.io/badge/gitleaks-D93025?style=flat-square" alt="gitleaks"/>
+<img src="https://img.shields.io/badge/SAST-2E7D32?style=flat-square" alt="sast"/>
+
+</td>
+<td valign="top" width="33%" align="center">
+
+**Redes & Acesso**
+
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
+<img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="tailscale"/>
+<img src="https://img.shields.io/badge/UFW-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="ufw"/>
+
+</td>
+</tr>
 </table>
 
 </div>
@@ -215,6 +304,16 @@ Skills: consolida o conhecimento do MBA como base de consulta rápida para o dia
 Caderno público da pós: código Java, anotações e prints de execução, aula a aula.<br>
 Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AWS, UX/UI, XP e gestão de projetos. O repositório se atualiza sozinho a cada aula estudada.
 
+- [**automacao-linkedin**](https://github.com/douglascshun/automacao-linkedin)<br>
+Post diário no LinkedIn sem servidor, direto do GitHub Actions: anotações em Markdown reescritas com IA (Gemini), imagem de capa gerada por IA e publicação pela API oficial.<br>
+Skills: GitHub Actions, Python, IA generativa, API do LinkedIn.
+<br>
+
+- [**ConfigDeLabP2P**](https://github.com/douglascshun/ConfigDeLabP2P)<br>
+Cyber range isolado e monitorado: link ponto a ponto, SSHFS com chaves, firewall UFW restritivo e monitoramento com Wazuh.<br>
+Skills: Redes, hardening, SSHFS, UFW, Wazuh.
+<br>
+
 
 <br>
 <br>
@@ -231,6 +330,67 @@ Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AW
 <p align="center"><img src="https://raw.githubusercontent.com/douglascshun/douglascshun/output/activity-graph.svg" alt="Gráfico de contribuições dos últimos 31 dias" width="100%"/></p>
 
 
+
+<br>
+<br>
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
+<!-- ══════════════════════════ EXPERIÊNCIA ══════════════════════════ -->
+## Experiência Profissional
+<a id="experiencia"></a>
+
+<div align="center">
+
+<table>
+<thead>
+<tr>
+<th align="left">Empresa</th>
+<th align="left">Cargo</th>
+<th align="left">Período</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CNPJ próprio (autônomo)</strong></td>
+<td>Analista de Segurança da Informação<br><sub>Pentests internos e externos em Linux, Windows, web e APIs; OWASP Top 10; automação em Python, Bash e PowerShell; relatórios com base na ISO 27001.</sub></td>
+<td>Jun 2025 - atual</td>
+</tr>
+<tr>
+<td><strong>Atol Incorporadora</strong></td>
+<td>Engenheiro de Software Full Stack<br><sub>Intranet corporativa (RH, acessos, obras) com FastAPI, PostgreSQL e Next.js; LLMs para OCR de documentos; SAST e testes como gates de merge.</sub></td>
+<td>Mai 2026 - Out 2026</td>
+</tr>
+<tr>
+<td><strong>Be Happy Tabacaria (freelance)</strong></td>
+<td>Engenheiro de Software Full Stack<br><sub>ERP em Odoo 18: PDV com conciliação de caixa, RBAC, transferência e reabastecimento de estoque; Docker com PostgreSQL.</sub></td>
+<td>Jul 2026 - Set 2026</td>
+</tr>
+<tr>
+<td><strong>Confidencial (temporário)</strong></td>
+<td>Engenheiro de Software Full Stack<br><sub>Plataforma proptech de ponta a ponta: feeds XML no padrão VRSync, rate limiting, auditoria append-only, deploy blue/green, Playwright e AWS.</sub></td>
+<td>Fev 2026 - Mai 2026</td>
+</tr>
+<tr>
+<td><strong>Bugcrowd (trainee)</strong></td>
+<td>Bug Hunter<br><sub>Bug bounty em aplicações web e APIs: reconhecimento, validação de impacto e relatórios com evidências.</sub></td>
+<td>Nov 2024 - Set 2025</td>
+</tr>
+<tr>
+<td><strong>W Jobs RH e Consultoria</strong></td>
+<td>Treinador Técnico e Professor<br><sub>Aulas no curso Técnico em Administração e de introdução à informática.</sub></td>
+<td>Nov 2022 - Ago 2023</td>
+</tr>
+<tr>
+<td><strong>MicroPRO</strong></td>
+<td>Professor de Hardware e Informática<br><sub>Aulas de hardware, Windows, Linux e macOS, com material didático próprio.</sub></td>
+<td>Fev 2022 - Dez 2022</td>
+</tr>
+</tbody>
+</table>
+
+</div>
 
 <br>
 <br>
@@ -676,6 +836,47 @@ Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AW
 - Prototipagem
 - Mudanças
 
+<img src="https://img.shields.io/badge/Metodologias_de_Desenvolvimento_de_Software-8AE675?style=flat-square" alt="u15"/>
+
+- Introdução às Metodologias de Desenvolvimento de Software
+- Integração Negócio e TI
+- Planejamento Estratégico no Desenvolvimento de Software
+- Modelagem de Processos de Negócios com BPMN
+- Introdução ao DevOps
+- Fundamentos e Aplicações das Metodologias Ágeis
+- Design Thinking no Desenvolvimento de Software
+- Prototipação e Validação de Software
+
+<img src="https://img.shields.io/badge/Programação_Extrema-8AE675?style=flat-square" alt="u16"/>
+
+- Introdução à linguagem de programação Java
+- Ambiente Java
+- Operadores
+- Instrução Java
+- Instruções de Loop
+- String e Arrays
+- Conceitos de Programação Orientada a Objetos em Java
+- Modificadores de Acesso
+- Trabalhando com String
+- Usando Collection, Parte 1
+- Usando Collection, Parte 2
+- Banco de Dados com Java
+- Exceções
+- Exceções Direcionadas
+- Trabalhando com arquivos
+- Threads
+
+<img src="https://img.shields.io/badge/Essencial_DataBase-8AE675?style=flat-square" alt="u17"/>
+
+- Projeto de Banco de Dados
+- Prática de Projeto de Banco de Dados com MER
+- Linguagem SQL, Comandos DDL
+- Linguagem SQL, Comandos DML e DQL
+- Consulta com Funções de uma única Linha
+- Joins
+- Funções de Grupo e Subconsultas
+- Criação de Outros Objetos
+
 </div>
 </details>
 
@@ -756,6 +957,15 @@ gantt
     title Jornada em Cybersecurity & Engenharia | Douglas Cshunderlick
     dateFormat  YYYY-MM-DD
     axisFormat %Y-%m
+
+    section Universidade União das Américas                    
+    Essencial DataBase                                                   :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                   
+    Programação Extrema                                                  :done, 2026-12-26, 1d
+
+    section Universidade União das Américas                  
+    Metodologias de Desenvolvimento de Software                          :done, 2026-12-26, 1d
 
     section Universidade União das Américas                
     Gerenciamento Avançado de Projetos                                   :done, 2026-12-26, 1d
@@ -872,6 +1082,34 @@ gantt
   <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
 </div>
 
+<!-- ══════════════════════════ RECOMENDAÇÕES ══════════════════════════ -->
+## Recomendações no LinkedIn
+<a id="recomendacoes"></a>
+
+> …enquanto a maioria olha pra uma feature e pensa "funciona?", ele já pergunta "onde isso quebra e quem consegue explorar".
+>
+> **Geovana G. Grigorio**, Desenvolvedora Full Stack, colega de equipe na Atol
+
+> …vai direto na causa, pensa nas implicações de segurança que muita gente deixa passar e entrega com qualidade.
+>
+> **Ingrid Ilario**, Engenheira de Software Fullstack, colega na Atol
+
+> Excelente profissional com atuação em aulas de informática e Suporte Técnico, gestão dos alunos e manutenção das turmas…
+>
+> **Leonardo Menezes da Silva**, Professor de informática, trabalhou com o Douglas
+
+> Douglas é um excelente profissional de Cybersecurity e Infraestrutura
+>
+> **Cristiano Negrão**, IT Technician / IT Manager, foi professor do Douglas
+
+<sub>Trechos literais das recomendações públicas no <a href="https://www.linkedin.com/in/cshunderlick/details/recommendations/">LinkedIn</a>.</sub>
+
+<br>
+<br>
+<div align="center">
+  <img src="https://64.media.tumblr.com/f444263be6597f8981d2b9cf3d0c7408/f74decdc69e61f0a-9a/s400x600/a157756e4c56be0e5e51a9e4c79ba781a451e94a.gifv" width="100%" height ="2px"alt="Dark Terminal Background" style="filter: brightness(0.8);">
+</div>
+
 <!-- ══════════════════════════ CONTATO ══════════════════════════ -->
 
 ## Conecte-se Comigo
@@ -888,6 +1126,9 @@ gantt
 <a href="https://www.linkedin.com/in/cshunderlick/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
 <a href="https://tryhackme.com/p/D.r4bbi7"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="thm"/></a>
 <a href="mailto:douglascshunderlick@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
+<a href="https://douglascshun.github.io"><img src="https://img.shields.io/badge/Portfólio-1987F0?style=for-the-badge&logo=githubpages&logoColor=white" alt="portfolio"/></a>
+<a href="https://site-servicos.douglascshunderlick.workers.dev"><img src="https://img.shields.io/badge/Serviços-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="servicos"/></a>
+<a href="https://wa.me/5512982371002"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="whatsapp"/></a>
 <a href="https://www.hackingisnotacrime.org/"><img src="https://img.shields.io/badge/Hacking_is_NOT_a_Crime-9FEF00?style=for-the-badge&logo=hackaday&logoColor=black" alt="hinc"/></a>
   </div>
 
