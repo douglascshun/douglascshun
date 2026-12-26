@@ -255,7 +255,7 @@ Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AW
 <tr>
 <td><img src="assets/logos/uniamerica.png" height="26" align="center" alt="Uniamérica"/> <strong>União das Américas</strong></td>
 <td>MBA em Segurança da Informação</td>
-<td>Nov 2025 - Nov 2026 <sub>(previsão)</sub></td>
+<td>Nov 2025 - Nov 2026 <sub>(concluído)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/uniamerica.png" height="26" align="center" alt="Uniamérica"/> <strong>União das Américas</strong></td>

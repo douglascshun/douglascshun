@@ -233,7 +233,7 @@ Skills: Service enumeration, hard-coded creds, direct root.
 <tr>
 <td><img src="assets/logos/uniamerica.png" height="26" align="center" alt="Uniamérica"/> <strong>União das Américas</strong></td>
 <td>MBA in Information Security</td>
-<td>Nov 2025 - Nov 2026 <sub>(expected)</sub></td>
+<td>Nov 2025 - Nov 2026 <sub>(completed)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/uniamerica.png" height="26" align="center" alt="Uniamérica"/> <strong>União das Américas</strong></td>
