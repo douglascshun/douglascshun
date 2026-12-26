@@ -238,7 +238,7 @@ Skills: Enumeración servicios, hard-coded creds, root directo.
 <tr>
 <td><img src="assets/logos/uniamerica.png" height="26" align="center" alt="Uniamérica"/> <strong>União das Américas</strong></td>
 <td>Pós-graduação em Engenharia de Software</td>
-<td>Nov 2025 - Nov 2026 <sub>(previsto)</sub></td>
+<td>Nov 2025 - Dic 2026 <sub>(previsto)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong></td>

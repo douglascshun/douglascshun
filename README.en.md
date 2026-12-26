@@ -238,7 +238,7 @@ Skills: Service enumeration, hard-coded creds, direct root.
 <tr>
 <td><img src="assets/logos/uniamerica.png" height="26" align="center" alt="Uniamérica"/> <strong>União das Américas</strong></td>
 <td>Postgraduate in Software Engineering</td>
-<td>Nov 2025 - Nov 2026 <sub>(expected)</sub></td>
+<td>Nov 2025 - Dec 2026 <sub>(expected)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong></td>

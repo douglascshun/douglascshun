@@ -260,7 +260,7 @@ Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AW
 <tr>
 <td><img src="assets/logos/uniamerica.png" height="26" align="center" alt="Uniamérica"/> <strong>União das Américas</strong></td>
 <td>Pós-graduação em Engenharia de Software</td>
-<td>Nov 2025 - Nov 2026 <sub>(previsão)</sub></td>
+<td>Nov 2025 - Dez 2026 <sub>(previsão)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong></td>
