@@ -241,9 +241,9 @@ Skills: Enumeración servicios, hard-coded creds, root directo.
 <td>Nov 2025 - Dic 2026 <sub>(previsto)</sub></td>
 </tr>
 <tr>
-<td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong></td>
+<td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong> <sub>(grupo Cruzeiro do Sul)</sub></td>
 <td>Tecnólogo en Análisis y Desarrollo de Sistemas</td>
-<td>Ene 2023 - Mar 2026 <sub>(completado)</sub></td>
+<td>Ene 2023 - Dic 2025 <sub>(completado)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/ifsp.png" height="26" align="center" alt="IFSP"/> <strong>IFSP</strong></td>

@@ -241,9 +241,9 @@ Skills: Service enumeration, hard-coded creds, direct root.
 <td>Nov 2025 - Dec 2026 <sub>(expected)</sub></td>
 </tr>
 <tr>
-<td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong></td>
+<td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong> <sub>(Cruzeiro do Sul group)</sub></td>
 <td>Associate Degree in Systems Analysis and Development</td>
-<td>Jan 2023 - Mar 2026 <sub>(completed)</sub></td>
+<td>Jan 2023 - Dec 2025 <sub>(completed)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/ifsp.png" height="26" align="center" alt="IFSP"/> <strong>IFSP</strong></td>

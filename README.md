@@ -263,9 +263,9 @@ Skills: Java, estruturas de dados, banco de dados e modelagem, BI e Big Data, AW
 <td>Nov 2025 - Dez 2026 <sub>(previsão)</sub></td>
 </tr>
 <tr>
-<td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong></td>
+<td><img src="assets/logos/modulo.png" height="26" align="center" alt="Centro Universitário Módulo"/> <strong>Centro Universitário Módulo</strong> <sub>(grupo Cruzeiro do Sul)</sub></td>
 <td>Tecnólogo em Análise e Desenvolvimento de Sistemas</td>
-<td>Jan 2023 - Mar 2026 <sub>(concluído)</sub></td>
+<td>Jan 2023 - Dez 2025 <sub>(concluído)</sub></td>
 </tr>
 <tr>
 <td><img src="assets/logos/ifsp.png" height="26" align="center" alt="IFSP"/> <strong>IFSP</strong></td>
