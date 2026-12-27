@@ -1047,40 +1047,40 @@ gantt
     Gestão do Tempo                                                      :done, 2026-12-26, 1d
 
     section Universidade União das Américas                          
-    Análise de Dados e BI para Tomada de Decisão                         :done, 2026-12-26, 1d
+    Análise de Dados e BI para Tomada de Decisão                         :done, 2026-12-25, 1d
 
     section Universidade União das Américas                         
-    Cloud diversity AWS                                                  :done, 2026-12-26, 1d
+    Cloud diversity AWS                                                  :done, 2026-12-24, 1d
 
     section Universidade União das Américas                        
-    Arquitetura e Modelagem de Dados                                     :done, 2026-12-26, 1d
+    Arquitetura e Modelagem de Dados                                     :done, 2026-12-23, 1d
 
     section Universidade União das Américas                       
-    Plataformas para Desenvolvimento em Nuvem                            :done, 2026-12-26, 1d
+    Plataformas para Desenvolvimento em Nuvem                            :done, 2026-12-22, 1d
 
     section Universidade União das Américas                      
-    Arquitetura de BI e Big Data                                         :done, 2026-12-26, 1d
+    Arquitetura de BI e Big Data                                         :done, 2026-12-21, 1d
 
     section Universidade União das Américas                     
-    Estruturas de Dados para Sistemas Inteligentes                       :done, 2026-12-26, 1d
+    Estruturas de Dados para Sistemas Inteligentes                       :done, 2026-12-20, 1d
 
     section Universidade União das Américas                    
-    Essencial DataBase                                                   :done, 2026-12-26, 1d
+    Essencial DataBase                                                   :done, 2026-12-19, 1d
 
     section Universidade União das Américas                   
-    Programação Extrema                                                  :done, 2026-12-26, 1d
+    Programação Extrema                                                  :done, 2026-12-18, 1d
 
     section Universidade União das Américas                  
-    Metodologias de Desenvolvimento de Software                          :done, 2026-12-26, 1d
+    Metodologias de Desenvolvimento de Software                          :done, 2026-12-17, 1d
 
     section Universidade União das Américas                
-    Gerenciamento Avançado de Projetos                                   :done, 2026-12-26, 1d
+    Gerenciamento Avançado de Projetos                                   :done, 2026-12-16, 1d
 
     section Universidade União das Américas               
-    Interface de Software                                                :done, 2026-12-26, 1d
+    Interface de Software                                                :done, 2026-12-15, 1d
 
     section Universidade União das Américas              
-    Lógica de Programação com Java                                       :done, 2026-12-22, 1d
+    Lógica de Programação com Java                                       :done, 2026-12-14, 1d
 
     section Universidade União das Américas             
     Data Mapping and Privacy Governance                                   :done, 2026-05-15, 1d
